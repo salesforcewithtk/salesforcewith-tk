@@ -1,0 +1,8 @@
+# Brainstorm / visual-companion working files
+.superpowers/
+
+# Local tooling
+.claude/
+
+# macOS
+.DS_Store
